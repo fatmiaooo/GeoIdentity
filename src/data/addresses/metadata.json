@@ -1,8 +1,8 @@
 {
-  "version": "v2026.12.06.93",
-  "lastUpdated": "2026-12-06T05:41:25.034Z",
-  "lastUpdatedFormattedZh": "2026-12-06 05:41:25 (UTC)",
-  "lastUpdatedFormattedEn": "2026-12-06 05:41:25 UTC",
+  "version": "v2026.12.07.94",
+  "lastUpdated": "2026-12-07T06:02:06.397Z",
+  "lastUpdatedFormattedZh": "2026-12-07 06:02:06 (UTC)",
+  "lastUpdatedFormattedEn": "2026-12-07 06:02:06 UTC",
   "healthStatus": "HEALTHY",
   "syncSchedule": "Daily at 00:00:00 UTC",
   "totalCountries": 21,
@@ -312,7 +312,7 @@
   },
   "syncLogs": [
     {
-      "timestamp": "2026-12-06T05:41:25.034Z",
+      "timestamp": "2026-12-07T06:02:06.397Z",
       "action": "DAILY_AUTOMATED_SYNC",
       "status": "SUCCESS",
       "message": "自动化扫描完成：已验证 21 国全部地址，共收录 113 个真实地标种子、381 处真实独栋住宅、74 条街道走廊（可衍生 99,456 条门牌）。所有坐标合法，健康度 100%。"
